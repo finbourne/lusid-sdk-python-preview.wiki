@@ -10,7 +10,7 @@ In order to make calls to the LUSID API you will need:
 
 All authenticated calls to the LUSID API require an OpenID Connect ID token which is issued from a your token issuer url. The details of these can be found on your LUSID portal under "Applications" within the "Identity and Access Management" section. 
 
-![iam-app.png]
+[[iam-app.png]]
 
 Once you have the required details, they can be supplied to the SDK as environment variables or via a file. The SDK will first check for the existence of the environment variables and if not found, will then check for `secrets.json` file.
 
