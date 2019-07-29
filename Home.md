@@ -2,7 +2,6 @@
 
 * [Installing the SDK](https://github.com/finbourne/lusid-sdk-python-preview/wiki/Installing-the-SDK)
 * [Running the tutorials](https://github.com/finbourne/lusid-sdk-python-preview/wiki/Running-the-tutorials)
-  * [API credentials](https://github.com/finbourne/lusid-sdk-python-preview/wiki/API-credentials)
 
 # Advanced
 
