@@ -9,4 +9,4 @@
 
 # Contributing
 
-* [Contributing guide](https://github.com/finbourne/lusid-sdk-python-preview/wiki/Contributing-guide)
+* [Contributing guide](https://github.com/finbourne/lusid-sdk-python-preview/blob/master/CONTRIBUTING.md)
