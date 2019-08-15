@@ -2,17 +2,11 @@ We have provided a set of examples within the [repository](https://github.com/fi
 
 ## API Credentials
 
-In order to make calls to the LUSID API you will need:
-* Your LUSID API url
-* A valid username and password (this can be either a LUSID personal or service account)
-* A valid OpenID Connect bearer token
-* Your LUSID OpenID Connect Client ID
-
 All authenticated calls to the LUSID API require an OpenID Connect ID token which is issued from a your token issuer url. The details of these can be found on your LUSID portal under "Applications" within the "Identity and Access Management" section. 
 
 [[iam-app.png]]
 
-Once you have the required details, they can be supplied to the SDK as environment variables or via a file. The SDK will first check for the existence of the environment variables and if not found, will then check for `secrets.json` file.
+The API details can be supplied to the SDK as environment variables or via a file. The SDK will first check for the existence of the environment variables and if not found, will then check for `secrets.json` file.
 
 ### Environment Variables
 
@@ -58,10 +52,25 @@ To supply the SDK configuration via a file, create a `secrets.json` in the `test
 
 ## Running the Tutorials
 
-Run the tutorials with the following command from within the [`sdk`](https://github.com/finbourne/lusid-sdk-csharp-preview/tree/master/sdk) folder :
+The tutorials can be run as tests from within the [`sdk`](https://github.com/finbourne/lusid-sdk-csharp-preview/tree/master/sdk) folder. First install the required dependencies via `pip`:
 
-```bash
+```
+$ pip install -r requirements.txt
+```
+
+Run the tests with the following command:
+
+Windows:
+
+```
+$ set PYTHONPATH=%PYTHONPATH%;%cd%;%cd%\tests
 $ python -m unittest discover -v
+```
+
+macOS/linux:
+
+```
+$ PYTHONPATH=$(pwd):$(pwd)/tests python -m unittest discover -v
 ```
 
 ### Docker
@@ -82,4 +91,3 @@ Run the tests
 ```
 $ docker run --rm -it --name lusid-sdk-python-preview-test -v `pwd`:/usr/src finbourne/lusid-sdk-python-preview-test
 ```
-

@@ -8,8 +8,6 @@ Following these guidelines will help us effectively manage the contribution proc
 
 We have open sourced our SDKs to help make it easy for you to use LUSID and welcome conntributions from our community. There are many ways to contribute, from writing code samples, improving the documentation, submitting bug reports and feature requests or writing code which can be incorporated into the SDK itself. This section guides you through submitting a contribution to the LUSID SDK.
 
-Please don't use the issue tracker for support questions, for help on using LUSID please contact support@lusid.com
-
 ## Reporting bugs
 
 **If you find a security vulnerability, please do NOT open an issue. Any security issues should be submitted directly to soc@finbourne.com.**
@@ -32,3 +30,8 @@ If you are unable to find your issue then please raise an issue using the provid
 ## Code review process
 
 The Core Team reviews pull requests on a regular basis and will give feedback on the corresponding issue in the repo. After feedback has been given it is expected that you respond within two weeks, the pull request may be closed if it does not show any signs of activity. A [Travis CI](https://travis-ci.org) build will run as part of your pull request, at a minimum this needs to be passing before your contribution is accepted. 
+
+
+# Getting in touch
+
+Please don't use the issue tracker for support questions, for help on using LUSID please contact support@lusid.com
