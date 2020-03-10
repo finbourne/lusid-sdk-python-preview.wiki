@@ -52,14 +52,21 @@ The path to the `secrets.json` is then passed to an instance of [`ApiClientBuild
 
 # Using a Proxy
 
-If you use a proxy you can supply the proxy details via the following environment variables. These are optional and only needed if you use a proxy.
+If you use a proxy you can supply the proxy details in the following ways. These are optional and only needed if you use a proxy. Let us imagine in this case that we have the following proxy details:
+
+- Proxy Address "https://www.myproxy.com:8888"
+- Proxy Username "proxy_example_user"
+- Proxy Password "proxy_example_pass"
+- Certificate File "/path/to/your/certificate.pem"
+
+## Environment Variables
 
 | Name |  Value |
 | --- | --- |
-| `FBN_PROXY_ADDRESS` | Proxy address e.g. proxy.internal.myco.com |
-| `FBN_PROXY_USERNAME` | Proxy username |
-| `FBN_PROXY_PASSWORD` | Proxy password |
-| `FBN_CLIENT_CERTIFICATE` | Certificate to use |
+| `FBN_PROXY_ADDRESS` | e.g. https://www.myproxy.com:8888 |
+| `FBN_PROXY_USERNAME` | e.g. proxy_example_user |
+| `FBN_PROXY_PASSWORD` | e.g. proxy_example_pass |
+| `FBN_CLIENT_CERTIFICATE` | e.g. /path/to/your/certificate.pem |
 
 ## Configuration File
 
@@ -73,12 +80,12 @@ If you use a proxy you can supply the proxy details via the following environmen
     "username": "",
     "password": "",
     "applicationName": "",
-    "clientCertificate": ""    
+    "clientCertificate": "/path/to/your/certificate.pem"    
   },
   "proxy": {
-    "address": "",
-    "username": "",
-    "password": ""
+    "address": "https://www.myproxy.com:8888",
+    "username": "proxy_example_user",
+    "password": "proxy_example_pass"
   }
 }
 ```
@@ -87,9 +94,9 @@ If you use a proxy you can supply the proxy details via the following environmen
 from lusid.utilities import ApiClientFactory
 
 api_factory = ApiClientFactory(
-  certificate_filename="",
-  proxy_url="",
-  proxy_username="",
-  proxy_password="",
+  certificate_filename="/path/to/your/certificate.pem",
+  proxy_url="https://www.myproxy.com:8888",
+  proxy_username="proxy_example_user",
+  proxy_password="proxy_example_pass",
 )
 ```
