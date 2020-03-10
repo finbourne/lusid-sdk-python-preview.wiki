@@ -49,3 +49,47 @@ To supply the SDK configuration via a file, create a `secrets.json` with the str
 | `applicationName` | An optional identifier for your application |
 
 The path to the `secrets.json` is then passed to an instance of [`ApiClientBuilder.build()`](https://github.com/finbourne/lusid-sdk-python-preview/blob/master/sdk/lusid/utilities/api_client_builder.py) which returns a configured LUSID API client. For examples on how to do this refer to the [tutorials](https://github.com/finbourne/lusid-sdk-python-preview/tree/master/sdk/tests/tutorials).
+
+# Using a Proxy
+
+If you use a proxy you can supply the proxy details via the following environment variables. These are optional and only needed if you use a proxy.
+
+| Name |  Value |
+| --- | --- |
+| `FBN_PROXY_ADDRESS` | Proxy address e.g. proxy.internal.myco.com |
+| `FBN_PROXY_USERNAME` | Proxy username |
+| `FBN_PROXY_PASSWORD` | Proxy password |
+| `FBN_CLIENT_CERTIFICATE` | Certificate to use |
+
+## Configuration File
+
+``` json
+{
+  "api" : {
+    "apiUrl": "",
+    "tokenUrl": "",
+    "clientId": "",
+    "clientSecret": "",
+    "username": "",
+    "password": "",
+    "applicationName": "",
+    "clientCertificate": ""    
+  },
+  "proxy": {
+    "address": "",
+    "username": "",
+    "password": ""
+  }
+}
+```
+
+```python
+from lusid.utilities import ApiClientFactory
+
+api_factory = ApiClientFactory(
+  certificate_filename="",
+  proxy_url="",
+  proxy_username="",
+  proxy_password="",
+)
+```
