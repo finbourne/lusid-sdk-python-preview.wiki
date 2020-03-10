@@ -62,15 +62,6 @@ If you use a proxy you can supply the proxy details. These are optional and only
 
 You can supply these details via:
 
-## Environment Variables
-
-| Name |  Value |
-| --- | --- |
-| `FBN_PROXY_ADDRESS` | e.g. https://www.myproxy.com:8888 |
-| `FBN_PROXY_USERNAME` | e.g. proxy_example_user |
-| `FBN_PROXY_PASSWORD` | e.g. proxy_example_pass |
-| `FBN_CLIENT_CERTIFICATE` | e.g. /path/to/your/certificate.pem |
-
 ## Configuration File
 
 ``` json
@@ -93,6 +84,17 @@ You can supply these details via:
 }
 ```
 
+## Environment Variables
+
+| Name |  Value |
+| --- | --- |
+| `FBN_PROXY_ADDRESS` | e.g. https://www.myproxy.com:8888 |
+| `FBN_PROXY_USERNAME` | e.g. proxy_example_user |
+| `FBN_PROXY_PASSWORD` | e.g. proxy_example_pass |
+| `FBN_CLIENT_CERTIFICATE` | e.g. /path/to/your/certificate.pem |
+
+## Directly to the ApiClientFactory
+
 ```python
 from lusid.utilities import ApiClientFactory
 
@@ -103,3 +105,5 @@ api_factory = ApiClientFactory(
   proxy_password="proxy_example_pass",
 )
 ```
+
+The proxy and certificate details will be used in all LUSID requests as well as authentication requests to Okta to generate an access token for LUSID.
