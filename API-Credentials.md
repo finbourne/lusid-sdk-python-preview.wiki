@@ -52,12 +52,14 @@ The path to the `secrets.json` is then passed to an instance of [`ApiClientBuild
 
 # Using a Proxy
 
-If you use a proxy you can supply the proxy details in the following ways. These are optional and only needed if you use a proxy. Let us imagine in this case that we have the following proxy details:
+If you use a proxy you can supply the proxy details. These are optional and only needed if you use a proxy. You can also specify a certificate to use to verify the SSL connection, this is required if your proxy re-signs traffic. Let us imagine in this case that we have the following proxy details:
 
 - Proxy Address "https://www.myproxy.com:8888"
 - Proxy Username "proxy_example_user"
 - Proxy Password "proxy_example_pass"
 - Certificate File "/path/to/your/certificate.pem"
+
+You can supply these details via:
 
 ## Environment Variables
 
