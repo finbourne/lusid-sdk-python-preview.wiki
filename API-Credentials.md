@@ -4,21 +4,7 @@ All authenticated calls to the LUSID API require an OpenID Connect ID token whic
 
 [[iam-app.png]]
 
-The API details can be supplied to the SDK as environment variables or via a file. The SDK will first check for the existence of the environment variables and if not found, will then check for `secrets.json` file.
-
-## Environment Variables
-
-The SDK configuration can be supplied by setting the following environment variables:
-
-| Name |  Value |
-| --- | --- |
-| `FBN_LUSID_API_URL` | Your LUSID API url, this is the value for 'API Url' in your portal |
-| `FBN_TOKEN_URL` | Okta endpoint to generate the authentication token, this is the value for 'Token Url' in your portal |
-| `FBN_CLIENT_ID` | OpenID Connect Client ID, this is the value for 'Client Id' in your portal |
-| `FBN_CLIENT_SECRET` | OpenID Connect Client Secret, this is the value for 'Secret' in your portal |
-| `FBN_USERNAME` | The username of the account being used for accessing the API |
-| `FBN_PASSWORD` | The password of the account being used for accessing the API |
-| `FBN_APP_NAME` | An optional identifier for your application |
+The API details can be supplied to the SDK as environment variables or via a file. If provided, the SDK will first check for a `secrets.json` file filling in any gaps via environment variables.
 
 ## Configuration File
 
@@ -48,7 +34,22 @@ To supply the SDK configuration via a file, create a `secrets.json` with the str
 | `password` | The password of the account being used for accessing the API |
 | `applicationName` | An optional identifier for your application |
 
-The path to the `secrets.json` is then passed to an instance of [`ApiClientBuilder.build()`](https://github.com/finbourne/lusid-sdk-python-preview/blob/master/sdk/lusid/utilities/api_client_builder.py) which returns a configured LUSID API client. For examples on how to do this refer to the [tutorials](https://github.com/finbourne/lusid-sdk-python-preview/tree/master/sdk/tests/tutorials).
+The path to the `secrets.json` file is passed to an instance of [`ApiClientFactory()`](https://github.com/finbourne/lusid-sdk-python-preview/blob/master/sdk/lusid/utilities/api_client_factory.py) which returns a configured LUSID API factory. For examples on how to do this refer to the [tutorials](https://github.com/finbourne/lusid-sdk-python-preview/tree/master/sdk/tests/tutorials).
+
+## Environment Variables
+
+The SDK configuration can be supplied by setting the following environment variables:
+
+| Name |  Value |
+| --- | --- |
+| `FBN_LUSID_API_URL` | Your LUSID API url, this is the value for 'API Url' in your portal |
+| `FBN_TOKEN_URL` | Okta endpoint to generate the authentication token, this is the value for 'Token Url' in your portal |
+| `FBN_CLIENT_ID` | OpenID Connect Client ID, this is the value for 'Client Id' in your portal |
+| `FBN_CLIENT_SECRET` | OpenID Connect Client Secret, this is the value for 'Secret' in your portal |
+| `FBN_USERNAME` | The username of the account being used for accessing the API |
+| `FBN_PASSWORD` | The password of the account being used for accessing the API |
+| `FBN_APP_NAME` | An optional identifier for your application |
+
 
 # Using a Proxy
 
