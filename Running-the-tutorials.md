@@ -21,7 +21,7 @@ $ python -m unittest discover -v
 macOS/linux:
 
 ```
-$ PYTHONPATH=$(pwd):$(pwd)/tests python -m unittest discover -v
+$ PYTHONPATH=$(pwd):$(pwd)/tests:${PYTHONPATH} python -m unittest discover -v
 ```
 
 ### Docker
