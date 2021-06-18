@@ -2,7 +2,7 @@ We have provided a set of examples within the [repository](https://github.com/fi
 
 ## Running the Tutorials
 
-The tutorials can be run as tests from within the [`sdk`](https://github.com/finbourne/lusid-sdk-csharp-preview/tree/master/sdk) folder. First set up your [API credentials](https://github.com/finbourne/lusid-sdk-python-preview/wiki/API-Credentials) (if using a `secrets.json` file place this in the `sdk` folder) and install the required dependencies via `pip`:
+The tutorials can be run as tests from within the [`sdk`](https://github.com/finbourne/lusid-sdk-csharp-preview/tree/master/sdk) folder. First set up your [API credentials](https://github.com/finbourne/lusid-sdk-python-preview/wiki/API-Credentials) (if using a `secrets.json` file place this in the `/sdk/tests` folder) and install the required dependencies via `pip`:
 
 ```
 $ pip install -r requirements.txt
